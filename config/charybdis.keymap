@@ -142,12 +142,12 @@
 
         layer_0 {
             bindings = <
-&kp ESC    &kp N1        &kp N2           &kp N3         &kp N4                  &kp N5      &kp N6     &kp N7                   &kp N8            &kp N9            &kp N0           &kp EQUAL
-&kp GRAVE  &kp Q         &kp W            &kp E          &kp R                   &kp T       &kp Y      &kp U                    &kp I             &kp O             &kp P            &kp LEFT_BRACKET
-&kp TAB    &HML LCTRL A  &HML LEFT_ALT S  &HML LCMD D    &HMShiftL LEFT_SHIFT F  &kp G       &kp H      &HMShiftR RIGHT_SHIFT J  &HMR RIGHT_WIN K  &HMR RIGHT_ALT L  &HMR RCTRL SEMI  &kp SQT
-&kp MINUS  &kp Z         &kp X            &kp C          &kp V                   &kp B       &kp N      &kp M                    &kp COMMA         &kp PERIOD        &kp BACKSLASH    &kp RIGHT_BRACKET
-                                          &kp BACKSPACE  &kp SPACE               &mo 1       &kp SPACE  &kp SLASH
-                                                         &mkp MB1                &mkp MB2    &kp ENTER
+&kp ESC    &kp N1        &kp N2           &kp N3       &kp N4                  &kp N5      &kp N6     &kp N7                   &kp N8            &kp N9            &kp N0           &kp EQUAL
+&kp GRAVE  &kp Q         &kp W            &kp E        &kp R                   &kp T       &kp Y      &kp U                    &kp I             &kp O             &kp P            &kp LEFT_BRACKET
+&kp TAB    &HML LCTRL A  &HML LEFT_ALT S  &HML LCMD D  &HMShiftL LEFT_SHIFT F  &kp G       &kp H      &HMShiftR RIGHT_SHIFT J  &HMR RIGHT_WIN K  &HMR RIGHT_ALT L  &HMR RCTRL SEMI  &kp SQT
+&kp MINUS  &kp Z         &kp X            &kp C        &kp V                   &kp B       &kp N      &kp M                    &kp COMMA         &kp PERIOD        &kp BACKSLASH    &kp RIGHT_BRACKET
+                                          &kp SPACE    &kp BACKSPACE           &mo 1       &kp SLASH  &kp SPACE
+                                                       &mkp MB1                &mkp MB2    &kp ENTER
             >;
 
             sensor-bindings = <&scroll_vertical_encoder &scroll_vertical_encoder>;
@@ -165,15 +165,15 @@
 &kp CAPS        &none            &none            &none            &none            &none         &none      &kp HOME  &kp UP    &kp PG_UP      &none    &kp RIGHT_BRACKET
 &kp LEFT_SHIFT  &none            &none            &none            &bt BT_NXT       &bt BT_CLR    &none      &kp LEFT  &kp DOWN  &kp RIGHT      &none    &none
 &kp LCTRL       &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &rgb_ug RGB_EFF  &rgb_ug RGB_TOG  &none         &none      &kp END   &none     &kp PAGE_DOWN  &none    &none
-                                                  &kp LEFT_ALT     &kp SPACE        &to 0         &none      &none
+                                                  &trans           &trans           &to 0         &none      &trans
                                                                    &mkp MB1         &mkp MB2      &kp ENTER
             >;
 
             sensor-bindings =
                 <&scroll_vertical_encoder>,
-                //<&inc_dec_kp A B>;,,,,,,,
-                //<&scroll_vertical_encoder>,,,,,,,,
-                // 编码器1：上下滚动,,,,,,,,,
+                //<&inc_dec_kp A B>;,,,,,,,,
+                //<&scroll_vertical_encoder>,,,,,,,,,
+                // 编码器1：上下滚动,,,,,,,,,,
                 <&scroll_horizontal_encoder>;
 
             label = "Navigation";
@@ -181,12 +181,12 @@
 
         layer_2 {
             bindings = <
-&kp ESC         &kp N1  &kp N2  &kp N3         &kp N4     &kp N5      &kp N6        &kp N7        &kp N8     &kp N9      &kp N0         &kp EQUAL
-&kp TAB         &kp Q   &kp W   &kp E          &kp R      &kp T       &kp Y         &kp U         &kp I      &kp O       &kp P          &kp LEFT_BRACKET
-&kp LEFT_SHIFT  &kp A   &kp S   &kp D          &kp F      &kp G       &kp H         &kp J         &kp K      &kp L       &kp SEMICOLON  &kp SQT
-&kp LCTRL       &kp Z   &kp X   &kp C          &kp V      &kp B       &kp N         &kp M         &kp COMMA  &kp PERIOD  &kp BACKSLASH  &kp MINUS
-                                &kp BACKSPACE  &kp SPACE  &mo 1       &kp LEFT_WIN  &kp LEFT_ALT
-                                               &mkp MB1   &mkp MB2    &kp ENTER
+&kp ESC         &kp N1  &kp N2  &kp N3     &kp N4         &kp N5          &kp N6        &kp N7     &kp N8     &kp N9      &kp N0         &kp EQUAL
+&kp TAB         &kp Q   &kp W   &kp E      &kp R          &kp T           &kp Y         &kp U      &kp I      &kp O       &kp P          &kp LEFT_BRACKET
+&kp LEFT_SHIFT  &kp A   &kp S   &kp D      &kp F          &kp G           &kp H         &kp J      &kp K      &kp L       &kp SEMICOLON  &kp SQT
+&kp LCTRL       &kp Z   &kp X   &kp C      &kp V          &kp B           &kp N         &kp M      &kp COMMA  &kp PERIOD  &kp SLASH      &kp MINUS
+                                &kp SPACE  &kp BACKSPACE  &mo 1           &kp LEFT_ALT  &kp SPACE
+                                           &mkp MB1       &kp LEFT_GUI    &kp ENTER
             >;
 
             sensor-bindings =
