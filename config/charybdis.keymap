@@ -146,12 +146,12 @@
 
         layer_0 {
             bindings = <
-&kp ESC    &kp N1             &kp N2                &kp N3           &kp N4                  &kp N5      &kp N6     &kp N7                   &kp N8            &kp N9            &kp N0           &kp EQUAL
-&kp GRAVE  &kp Q              &kp W                 &kp E            &kp R                   &kp T       &kp Y      &kp U                    &kp I             &kp O             &kp P            &kp LEFT_BRACKET
-&kp TAB    &HMShiftL LCTRL A  &HMShiftL LEFT_ALT S  &HML LEFT_GUI D  &HMShiftL LEFT_SHIFT F  &kp G       &kp H      &HMShiftR RIGHT_SHIFT J  &HMR RIGHT_WIN K  &HMR RIGHT_ALT L  &HMR RCTRL SEMI  &kp SQT
-&kp MINUS  &kp Z              &kp X                 &kp C            &kp V                   &kp B       &kp N      &kp M                    &kp COMMA         &kp PERIOD        &kp BACKSLASH    &kp RIGHT_BRACKET
-                                                    &kp BACKSPACE    &kp SPACE               &mo 1       &kp SPACE  &kp SLASH
-                                                                     &mkp MB1                &mkp MB2    &kp ENTER
+&kp ESC    &kp N1             &kp N2                &kp N3                &kp N4                  &kp N5      &kp N6     &kp N7                   &kp N8                 &kp N9                 &kp N0                &kp EQUAL
+&kp GRAVE  &kp Q              &kp W                 &kp E                 &kp R                   &kp T       &kp Y      &kp U                    &kp I                  &kp O                  &kp P                 &kp LEFT_BRACKET
+&kp TAB    &HMShiftL LCTRL A  &HMShiftL LEFT_ALT S  &HMShiftL LEFT_GUI D  &HMShiftL LEFT_SHIFT F  &kp G       &kp H      &HMShiftR RIGHT_SHIFT J  &HMShiftR RIGHT_WIN K  &HMShiftR RIGHT_GUI L  &HMShiftR RCTRL SEMI  &kp SQT
+&kp MINUS  &kp Z              &kp X                 &kp C                 &kp V                   &kp B       &kp N      &kp M                    &kp COMMA              &kp PERIOD             &kp BACKSLASH         &kp RIGHT_BRACKET
+                                                    &kp BACKSPACE         &kp SPACE               &mo 1       &kp SPACE  &kp SLASH
+                                                                          &mkp MB1                &mkp MB2    &kp ENTER
             >;
 
             sensor-bindings = <&scroll_vertical_encoder &scroll_vertical_encoder>;
@@ -175,9 +175,9 @@
 
             sensor-bindings =
                 <&scroll_vertical_encoder>,
-                //<&inc_dec_kp A B>;,,,,
-                //<&scroll_vertical_encoder>,,,,,
-                // 编码器1：上下滚动,,,,,,
+                //<&inc_dec_kp A B>;,,,,,
+                //<&scroll_vertical_encoder>,,,,,,
+                // 编码器1：上下滚动,,,,,,,
                 <&scroll_horizontal_encoder>;
 
             label = "Navigation";
