@@ -121,14 +121,14 @@
             compatible = "zmk,behavior-macro";
             label = "To2_macro_A";
             #binding-cells = <0>;
-            bindings = <&rgb_ug RGB_COLOR_HSB(250,100,50) &to 2>;
+            bindings = <&rgb_ug RGB_COLOR_HSB(250,100,50) &to 0>;
         };
 
         To2_macro: To2_macro {
             compatible = "zmk,behavior-macro";
             label = "To2_macro";
             #binding-cells = <0>;
-            bindings = <&rgb_ug RGB_EFF &rgb_ug RGB_COLOR_HSB(250,100,50) &to 2>;
+            bindings = <&rgb_ug RGB_EFF &rgb_ug RGB_COLOR_HSB(250,100,50) &to 0>;
         };
     };
 
@@ -136,7 +136,7 @@
         compatible = "zmk,combos";
 
         ToLayer2 {
-            bindings = <&tog 2>;
+            bindings = <&tog 0>;
             key-positions = <25 26 27 17 42>;
         };
     };
@@ -166,7 +166,7 @@
         layer_1 {
             bindings = <
 &kp F1          &kp F2           &kp F3           &kp F4           &kp F5           &kp F6        &kp F7     &kp F8    &kp F9    &kp F10        &kp F11  &kp F12
-&kp CAPS        &none            &none            &none            &none            &none         &none      &kp HOME  &kp UP    &kp PG_UP      &none    &none
+&kp CAPS        &none            &none            &none            &none            &none         &none      &kp HOME  &kp UP    &kp PG_UP      &none    &kp RIGHT_BRACKET
 &kp LEFT_SHIFT  &none            &none            &none            &bt BT_NXT       &bt BT_CLR    &none      &kp LEFT  &kp DOWN  &kp RIGHT      &none    &none
 &kp LCTRL       &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &rgb_ug RGB_EFF  &rgb_ug RGB_TOG  &none         &none      &kp END   &none     &kp PAGE_DOWN  &none    &none
                                                   &kp LEFT_ALT     &kp SPACE        &to 0         &none      &none
@@ -175,28 +175,27 @@
 
             sensor-bindings =
                 <&scroll_vertical_encoder>,
-                //<&inc_dec_kp A B>;,,,
-                //<&scroll_vertical_encoder>,,,,
-                // 编码器1：上下滚动,,,,,
+                //<&inc_dec_kp A B>;,,,,
+                //<&scroll_vertical_encoder>,,,,,
+                // 编码器1：上下滚动,,,,,,
                 <&scroll_horizontal_encoder>;
+
+            label = "Navigation";
         };
 
         layer_2 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &none     &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &none     &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans
-                                &trans  &trans    &trans
+&kp ESC         &kp N1  &kp N2  &kp N3         &kp N4     &kp N5      &kp N6     &kp N7     &kp N8     &kp N9      &kp N0         &kp EQUAL
+&kp TAB         &kp Q   &kp W   &kp E          &kp R      &kp T       &kp Y      &kp U      &kp I      &kp O       &kp P          &kp LEFT_BRACKET
+&kp LEFT_SHIFT  &kp A   &kp S   &kp D          &kp F      &kp G       &kp H      &kp J      &kp K      &kp L       &kp SEMICOLON  &kp SQT
+&kp LCTRL       &kp Z   &kp X   &kp C          &kp V      &kp B       &kp N      &kp M      &kp COMMA  &kp PERIOD  &kp BACKSLASH  &kp MINUS
+                                &kp BACKSPACE  &kp SPACE  &mo 1       &kp SPACE  &kp SLASH
+                                               &mkp MB1   &mkp MB2    &kp ENTER
             >;
 
             sensor-bindings =
                 <&scroll_vertical_encoder>,
-                //<&inc_dec_kp A B>;,,,
-                //<&scroll_vertical_encoder>,,,,
-                // 编码器1：上下滚动,,,,,
-                <&scroll_horizontal_encoder>;
+                <&scroll_vertical_encoder>;
         };
 
         layer_3 {
