@@ -49,7 +49,6 @@
 
         #binding-cells = <2>;
         tapping-term-ms = <200>;
-        hold-while-undecided;
         hold-trigger-key-positions = <0 1 2 3 4 5 12 13 14 15 16 17 24 25 26 27 28 29 36 37 38 39 40 41 48 49 50 53 54>;
         hold-trigger-on-release;
     };
@@ -61,7 +60,6 @@
 
         #binding-cells = <2>;
         tapping-term-ms = <200>;
-        hold-while-undecided;
         hold-trigger-on-release;
         hold-trigger-key-positions = <6 7 8 9 10 11 18 19 20 21 22 23 30 31 32 33 34 35 42 43 44 45 46 47 51 52 55>;
     };
@@ -73,7 +71,6 @@
 
         #binding-cells = <2>;
         tapping-term-ms = <200>;
-        hold-while-undecided;
         hold-trigger-key-positions = <0 1 2 3 4 5 12 13 14 15 16 17 24 25 26 27 28 29 36 37 38 39 40 41 48 49 50 53 54>;
         hold-trigger-on-release;
         flavor = "tap-preferred";
@@ -86,7 +83,6 @@
 
         #binding-cells = <2>;
         tapping-term-ms = <200>;
-        hold-while-undecided;
         hold-trigger-on-release;
         hold-trigger-key-positions = <6 7 8 9 10 11 18 19 20 21 22 23 30 31 32 33 34 35 42 43 44 45 46 47 51 52 55>;
         flavor = "tap-preferred";
@@ -146,12 +142,12 @@
 
         layer_0 {
             bindings = <
-&kp ESC    &kp N1             &kp N2                &kp N3                &kp N4                  &kp N5      &kp N6     &kp N7                   &kp N8                 &kp N9                 &kp N0                &kp EQUAL
-&kp GRAVE  &kp Q              &kp W                 &kp E                 &kp R                   &kp T       &kp Y      &kp U                    &kp I                  &kp O                  &kp P                 &kp LEFT_BRACKET
-&kp TAB    &HMShiftL LCTRL A  &HMShiftL LEFT_ALT S  &HMShiftL LEFT_GUI D  &HMShiftL LEFT_SHIFT F  &kp G       &kp H      &HMShiftR RIGHT_SHIFT J  &HMShiftR RIGHT_WIN K  &HMShiftR RIGHT_GUI L  &HMShiftR RCTRL SEMI  &kp SQT
-&kp MINUS  &kp Z              &kp X                 &kp C                 &kp V                   &kp B       &kp N      &kp M                    &kp COMMA              &kp PERIOD             &kp BACKSLASH         &kp RIGHT_BRACKET
-                                                    &kp BACKSPACE         &kp SPACE               &mo 1       &kp SPACE  &kp SLASH
-                                                                          &mkp MB1                &mkp MB2    &kp ENTER
+&kp ESC    &kp N1             &kp N2                &kp N3         &kp N4                  &kp N5      &kp N6     &kp N7                   &kp N8            &kp N9                 &kp N0                &kp EQUAL
+&kp GRAVE  &kp Q              &kp W                 &kp E          &kp R                   &kp T       &kp Y      &kp U                    &kp I             &kp O                  &kp P                 &kp LEFT_BRACKET
+&kp TAB    &HMShiftL LCTRL A  &HMShiftL LEFT_ALT S  &HML LCMD D    &HMShiftL LEFT_SHIFT F  &kp G       &kp H      &HMShiftR RIGHT_SHIFT J  &HMR RIGHT_WIN K  &HMShiftR RIGHT_ALT L  &HMShiftR RCTRL SEMI  &kp SQT
+&kp MINUS  &kp Z              &kp X                 &kp C          &kp V                   &kp B       &kp N      &kp M                    &kp COMMA         &kp PERIOD             &kp BACKSLASH         &kp RIGHT_BRACKET
+                                                    &kp BACKSPACE  &kp SPACE               &mo 1       &kp SPACE  &kp SLASH
+                                                                   &mkp MB1                &mkp MB2    &kp ENTER
             >;
 
             sensor-bindings = <&scroll_vertical_encoder &scroll_vertical_encoder>;
@@ -175,9 +171,9 @@
 
             sensor-bindings =
                 <&scroll_vertical_encoder>,
-                //<&inc_dec_kp A B>;,,,,,
-                //<&scroll_vertical_encoder>,,,,,,
-                // 编码器1：上下滚动,,,,,,,
+                //<&inc_dec_kp A B>;,,,,,,
+                //<&scroll_vertical_encoder>,,,,,,,
+                // 编码器1：上下滚动,,,,,,,,
                 <&scroll_horizontal_encoder>;
 
             label = "Navigation";
