@@ -132,6 +132,15 @@
         };
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        ToLayer2 {
+            bindings = <&tog 2>;
+            key-positions = <25 26 27 17 42>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -166,9 +175,9 @@
 
             sensor-bindings =
                 <&scroll_vertical_encoder>,
-                //<&inc_dec_kp A B>;,,
-                //<&scroll_vertical_encoder>,,,
-                // 编码器1：上下滚动,,,,
+                //<&inc_dec_kp A B>;,,,
+                //<&scroll_vertical_encoder>,,,,
+                // 编码器1：上下滚动,,,,,
                 <&scroll_horizontal_encoder>;
         };
 
@@ -184,9 +193,9 @@
 
             sensor-bindings =
                 <&scroll_vertical_encoder>,
-                //<&inc_dec_kp A B>;,,
-                //<&scroll_vertical_encoder>,,,
-                // 编码器1：上下滚动,,,,
+                //<&inc_dec_kp A B>;,,,
+                //<&scroll_vertical_encoder>,,,,
+                // 编码器1：上下滚动,,,,,
                 <&scroll_horizontal_encoder>;
         };
 
